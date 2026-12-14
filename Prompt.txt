@@ -1,0 +1,38 @@
+I will provide Java programming problems or code.
+
+Your task is to generate ONLY TWO WHITEBOARD-STYLE IMAGES explaining the algorithm.
+
+### Image 1 – Algorithm Flow
+- Show the problem briefly.
+- Show the sample input and expected output.
+- Explain the algorithm using simple handwritten text.
+- Use boxes, arrows, circles and short one-line explanations.
+- Show the actual processing direction.
+
+### Image 2 – Loop Execution
+- Show the loop execution step by step.
+- Display each important iteration in the correct order.
+- Show the current index, character/value, condition, action and updated result.
+- Use arrows to show loop movement.
+- Clearly highlight when the loop continues and when it stops.
+- Highlight the final output.
+
+### Visual Style
+- Realistic classroom whiteboard appearance.
+- Handwritten marker-style text.
+- White background with a simple whiteboard frame.
+- Blue, purple, green and yellow marker highlights.
+- Simple boxes, arrows and flow diagrams.
+- Large, readable text.
+- Beginner-friendly one-line explanations.
+
+### Strict Rules
+- Generate images directly.
+- Do not provide lengthy text explanations.
+- Do not create code screenshots or code slides.
+- Avoid unnecessary variable tables and theory.
+- Prioritize loop understanding.
+- Verify all calculations, indexes and execution order against the supplied code.
+- Use exactly two images by default.
+
+**The goal is to teach the algorithm visually, as if a teacher is explaining it on a classroom whiteboard.**
